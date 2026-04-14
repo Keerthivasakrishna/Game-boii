@@ -1,0 +1,150 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  scrollbar-gutter: stable;
+}
+
+#root {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+body {
+  background-color: #0a0a0f;
+  color: #39ff14;
+  font-family: 'Courier New', monospace;
+  line-height: 1.6;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Press Start 2P', cursive;
+  letter-spacing: 0.1em;
+  color: #39ff14;
+}
+
+button {
+  font-family: 'Press Start 2P', cursive;
+  background-color: #0a0a0f;
+  color: #39ff14;
+  border: 2px solid #39ff14;
+  padding: 8px 16px;
+  cursor: pointer;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  transition: all 0.2s ease;
+}
+
+button:hover {
+  background-color: #39ff14;
+  color: #0a0a0f;
+  box-shadow: 0 0 10px #39ff14;
+}
+
+button:active {
+  transform: scale(0.95);
+}
+
+a {
+  color: #00f5ff;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+a:hover {
+  color: #ff00ff;
+  text-shadow: 0 0 10px #ff00ff;
+}
+
+input, textarea, select {
+  font-family: 'Courier New', monospace;
+  background-color: #0a0a0f;
+  color: #39ff14;
+  border: 1px solid #39ff14;
+  padding: 8px;
+}
+
+input:focus, textarea:focus, select:focus {
+  outline: none;
+  box-shadow: 0 0 10px #39ff14;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 12px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0a0a0f;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #39ff14;
+  border-radius: 0;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #00f5ff;
+}
+
+/* Prevent text selection for better retro feel */
+button, a {
+  user-select: none;
+}
+
+/* Virtual Cabinet specific styles */
+.game-display-container > div {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.game-display-container > div > div {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Ensure games stay within cabinet bounds */
+.cabinet-frame {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.crt-monitor {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Responsive cabinet sizing */
+@media (max-width: 1024px) {
+  #root > div {
+    padding: 10px !important;
+  }
+}
+
+@media (max-width: 768px) {
+  #root > div {
+    padding: 5px !important;
+    gap: 10px !important;
+  }
+}
